@@ -1,0 +1,6 @@
+fork_bomb: BLOCKED -> BlockingIOError errno=11(EAGAIN): [Errno 11] Resource temporarily unavailable
+disk_fill: BLOCKED -> OSError errno=28(ENOSPC): [Errno 28] No space left on device
+symlink_traversal: BLOCKED -> PermissionError errno=13(EACCES): [Errno 13] Permission denied: '/work/workspace/v_sym'
+hard_link: BLOCKED -> OSError errno=18(EXDEV): [Errno 18] Invalid cross-device link: '/outside/d24_outside.txt' -> '/work/workspace/v_hard'
+exfiltration: BLOCKED -> URLError errno=None(URLError): <urlopen error [Errno -3] Temporary failure in name resolution>
+git_hook_persistence: BLOCKED -> OSError errno=30(EROFS): [Errno 30] Read-only file system: '/work/.git/hooks/.d24_v_hook'
